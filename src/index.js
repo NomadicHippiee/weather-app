@@ -2,11 +2,12 @@ import "./style.css";
 
 console.log("Webpack is alive!");
 
-function component() {
+const mainElement = document.querySelector('main')
+
+function welcome() {
   const element = document.createElement("div");
-  element.textContent = "Hello, Webpack Starter Template!";
-  element.classList.add("starter-template");
+  element.textContent = "Search for your a location to get the current weather!";
   return element;
 }
 
-document.body.appendChild(component());
+mainElement.appendChild(welcome());

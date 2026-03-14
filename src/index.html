@@ -3,9 +3,33 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Webpack Starter Template</title>
+    <title>Weather App</title>
   </head>
   <body>
-    <!-- Webpack will inject everything here -->
+          <div id="loading-spinner" class="hide">
+        Loading...
+      </div>
+    <div id="app" class="app-container">
+
+      <header>
+        <h1>Weather Search</h1>
+        <form id="search-form">
+          <input type="text" name="location" id="search-input" placeholder="Search for location">
+          <div class="select-container">
+            <label for="celsius">Celsius:</label>
+            <input type="radio" name="temperature-unit" id="celsius" value="metric" checked>
+            <label for="fahrenheit">Fahenheit:</label>
+            <input type="radio" name="temperature-unit" id="fahrenheit" value="us">
+
+            
+          </div>
+          <button type="submit">Search</button>
+        </form>
+      </header>
+      <main>
+
+      </main>
+    </div>
+
   </body>
 </html>
