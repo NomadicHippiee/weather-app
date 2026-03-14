@@ -1,5 +1,5 @@
 {
-  "name": "webpack-starter-template",
+  "name": "weather-app",
   "version": "1.0.0",
   "description": "",
   "main": "index.js",
@@ -11,15 +11,15 @@
   },
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/NomadicHippiee/webpack-starter-template.git"
+    "url": "git+https://github.com/NomadicHippiee/weather-app.git"
   },
   "keywords": [],
   "author": "",
   "license": "ISC",
   "bugs": {
-    "url": "https://github.com/NomadicHippiee/webpack-starter-template/issues"
+    "url": "https://github.com/NomadicHippiee/weather-app/issues"
   },
-  "homepage": "https://github.com/NomadicHippiee/webpack-starter-template#readme",
+  "homepage": "https://github.com/NomadicHippiee/weather-app#readme",
   "devDependencies": {
     "@eslint/js": "^10.0.1",
     "css-loader": "^7.1.2",

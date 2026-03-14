@@ -1,21 +1,17 @@
-# Webpack Starter Template
+# Weather App
 
-Basic Webpack 5 setup for small JavaScript projects.
+This project is made with the Visual Crossing Weather API. 
 
-How to use it:
+This project is made with webpack:
 
-1. Click the green "Use this template" button on GitHub
-2. Create your new repository
-3. Clone your new repository to your computer
+1. npm install     ← Install dependencies
+2. npm run dev     ← development with auto refresh
+3. npm run build   ← production files
 
-Then in the terminal:
+Check your code with ESLint and Prettier:
 
-npm install     ← Install dependencies
 npx eslint src/ ← Check your code with ESlint
 npx prettier -write src/ ← Run Prettier 
-npm run dev     ← development with auto refresh
-npm run build   ← production files
-
 
 Files you will work with:
 
