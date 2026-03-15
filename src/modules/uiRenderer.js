@@ -1,7 +1,7 @@
 
 function createCurrentWeatherComponent(currentWeatherData) {
     const container = document.createElement('div');
-    container.className ='current-weather-component';
+    container.className ='current-weather-component component';
 
     const location = document.createElement('h2');
     location.textContent = currentWeatherData.location;
@@ -34,7 +34,9 @@ function createCurrentWeatherComponent(currentWeatherData) {
 
 function createForecastComponent(forecastArray) {
     const container = document.createElement('div');
-    container.className = 'forecast-component';
+    const cardContainer = document.createElement('div');
+    cardContainer.className = 'card-container'
+    container.className = 'forecast-component component';
 
     const title = document.createElement('h3');
     title.textContent = "3-Day Forecast"; 
@@ -44,7 +46,9 @@ function createForecastComponent(forecastArray) {
         const card = document.createElement('div');
         card.className = 'forecast-card';
         const dateText = document.createElement('h4');
-        dateText.textContent = day.date;
+        const dateObj = new Date(day.date);
+        const dayName = dateObj.toLocaleDateString('en-US', {weekday: 'long'});
+        dateText.textContent = dayName;
         card.appendChild(dateText);
 
         const condition = document.createElement('p');
@@ -56,7 +60,10 @@ function createForecastComponent(forecastArray) {
         const lowTemp = document.createElement('p');
         lowTemp.textContent = "Low: " + day.tempMin + day.tempUnit;
         card.append(maxTemp, lowTemp);
+        cardContainer.appendChild(card);
     })
+
+    container.appendChild(cardContainer);
 
     return container; 
 }
